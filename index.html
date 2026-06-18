@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0d">
+<title>Kozo VIP Access — Race Day 2026</title>
+<meta property="og:title" content="Kozo VIP Access — Red Bull Box Cart Race 2026">
+<meta property="og:description" content="Your VIP gallery and testimonial portal from Sandton Drive.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0b0d;
+    --bg-soft:#15151b;
+    --gold:#c9a655;
+    --gold-light:#e8cd8a;
+    --amber:#ff7a45;
+    --text:#f3efe6;
+    --muted:#9b968c;
+    --border:rgba(201,166,85,.28);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;width:100%;background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;overflow:hidden;}
+  body{
+    min-height:100vh;
+    min-height:100dvh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:clamp(10px,3vw,14px);
+    padding:clamp(16px,5vw,32px);
+    padding-top:max(clamp(16px,5vw,32px),env(safe-area-inset-top));
+    padding-bottom:max(clamp(16px,5vw,32px),env(safe-area-inset-bottom));
+    background-image:
+      radial-gradient(ellipse at 50% 28%, rgba(201,166,85,.07), transparent 60%),
+      repeating-linear-gradient(135deg, rgba(255,255,255,.015) 0px, rgba(255,255,255,.015) 1px, transparent 1px, transparent 14px);
+  }
+  .pass{
+    width:min(380px,100%);
+    background:var(--bg-soft);
+    border:1px solid var(--border);
+    border-radius:16px;
+    box-shadow:0 30px 60px -20px rgba(0,0,0,.6);
+    overflow:hidden;
+    opacity:0;
+    transform:translateY(14px) scale(.98);
+    animation:rise .7s cubic-bezier(.2,.8,.2,1) .15s forwards;
+  }
+  @keyframes rise{to{opacity:1;transform:translateY(0) scale(1);}}
+  .pass__head{display:flex;justify-content:space-between;align-items:center;padding:clamp(14px,4vw,18px) clamp(18px,5vw,24px) 0;}
+  .tag{font-family:'Space Mono',monospace;font-size:clamp(.62rem,2vw,.7rem);letter-spacing:.18em;text-transform:uppercase;color:var(--gold);}
+  .tag--muted{color:var(--muted);}
+  .pass__body{padding:clamp(8px,3vw,12px) clamp(18px,5vw,24px) clamp(18px,5vw,22px);text-align:center;}
+  .issuer{font-family:'Space Mono',monospace;font-size:clamp(.6rem,2vw,.68rem);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .brand{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.8rem,14vw,4rem);line-height:1;letter-spacing:.03em;margin:clamp(6px,2vw,10px) 0 clamp(10px,2vw,14px);}
+  .event{font-size:clamp(.78rem,3vw,.92rem);font-weight:600;letter-spacing:.06em;text-transform:uppercase;}
+  .venue{margin-top:4px;font-size:clamp(.7rem,2.6vw,.8rem);color:var(--muted);letter-spacing:.03em;}
+  .perforation{position:relative;height:0;margin:clamp(14px,4vw,18px) 0 0;border-top:1px dashed var(--border);}
+  .perforation::before,.perforation::after{content:"";position:absolute;top:-9px;width:18px;height:18px;border-radius:50%;background:var(--bg);}
+  .perforation::before{left:-9px;}
+  .perforation::after{right:-9px;}
+  .pass__stub{padding:clamp(16px,4vw,20px) clamp(18px,5vw,24px) clamp(20px,5vw,26px);}
+  .cta{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:clamp(13px,3.4vw,16px) 0;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:#1a1410;font-weight:700;font-size:clamp(.85rem,3vw,.98rem);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border-radius:10px;transition:transform .15s ease,box-shadow .15s ease;}
+  .cta:hover,.cta:focus-visible{box-shadow:0 8px 24px -6px rgba(255,122,69,.45);transform:translateY(-1px);}
+  .cta:active{transform:scale(.97);}
+  .cta:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px;}
+  .cta svg{width:16px;height:16px;flex-shrink:0;}
+  .footer{font-family:'Space Mono',monospace;font-size:clamp(.58rem,2vw,.66rem);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);opacity:.6;text-align:center;}
+  @media (prefers-reduced-motion:reduce){.pass{animation:none;opacity:1;transform:none;}}
+</style>
+</head>
+<body>
+  <main class="pass">
+    <div class="pass__head">
+      <span class="tag">VIP Access</span>
+      <span class="tag tag--muted">Pass · 2026</span>
+    </div>
+    <div class="pass__body">
+      <div class="issuer">Kozo Travel &amp; Tourism</div>
+      <div class="brand">KOZO</div>
+      <div class="event">Red Bull Box Cart Race</div>
+      <div class="venue">Sandton Drive · Johannesburg</div>
+    </div>
+    <div class="perforation"></div>
+    <div class="pass__stub">
+      <!-- TODO: replace href="#" with the live gallery URL once deployed on Vercel -->
+      <a href="#" class="cta">
+        View VIP Gallery
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </main>
+  <div class="footer">Powered by Kozo Travel &amp; Tourism</div>
+</body>
+</html>
